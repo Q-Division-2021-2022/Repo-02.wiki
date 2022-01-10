@@ -1,6 +1,6 @@
 **Team Information**<br/>
 Team 02
-|Sr.no | Team Member | USN         | Roll No | Mobile   |
+|Sl.no | Team Member | USN         | Roll No | Mobile   |
 |------|-------------|-------------|---------|----------|
 |1.    |Jagadeesh D P|01fe21bee114 |1719     |9353812089|
 |2.    |Vinod Badni. |01FE21BCS305 |1710     |7892494287|
