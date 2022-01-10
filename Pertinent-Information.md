@@ -2,4 +2,5 @@
 
 SL no.|Concept/Idea|Component|Link    |Team Member Name|
 |-----|------------|---------|--------|----------------|
-| 1   |[Concept](https://drive.google.com/file/d/10_m0KgPnAu313ctshDn96tNJTT71aRf9/view?usp=sharing)|   -    |[Source](https://github.com/D-division-2020-2021-odd/Repo-04/wiki/1-.RANGOLI-MAKING-ROBOT)|Jagadeesh D P   |
+| 01  |[Concept](https://drive.google.com/file/d/10_m0KgPnAu313ctshDn96tNJTT71aRf9/view?usp=sharing)|   -    |[Source](https://github.com/D-division-2020-2021-odd/Repo-04/wiki/1-.RANGOLI-MAKING-ROBOT)|Jagadeesh D P   |
+|02 |Rangoli bot |[materials](Stepper Motor,Servo Motor,Linear Bearing,timing belt 6mm,timing belt pulley,Stepper Motor Clamp,timing belt and pulley,Wood Strip Block,Linear Motion Rod,RAMBo,Stepper Motor Bracket|[source](http://archive.fabacademy.org/archives/2016/fablabvigyanashram/teamWork/machine.html)|vinod s badni|
