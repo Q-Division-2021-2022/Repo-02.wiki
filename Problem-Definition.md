@@ -1,7 +1,7 @@
 # Need Statement
 ### Rangoli Bot
 "UK gruha seva" is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
-## Questions asked to the claint
+## Questions asked to the client
 |Sl No.|Quetions|Answers|Objectives|Conntraints|Functions|
 |------|--------|-------|----------|-----------|---------|
 |01.|Budget of bot|Rs3000|-|Yes|-|
