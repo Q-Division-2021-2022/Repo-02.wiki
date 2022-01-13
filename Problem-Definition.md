@@ -1,4 +1,4 @@
-# Need Statement
+Ni# Need Statement
 ### Rangoli Bot
 "UK gruha seva" is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
 ## Questions asked to the client
@@ -8,7 +8,7 @@
 |02|Size of the bot|1ft * 1ft * 1ft|-|Yes|-|
 |03|How much rangoli need to be stored once|200 gm|-|Yes|-|
 |04|Rangoli color options|2|-|Yes|-|
-|05|Customised or default rangoli|Default|-|Yes|-|
+|05|Customised or default rangoli|Default|-|-|Yes|
 |06|Last date to complete the bot|3 months|-|Yes|
 |07|Time limit to complete rongoli|2 minutes|-|Yes|-|
 |08|User friendly?|Yes|Yes|-|-|
