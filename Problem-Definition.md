@@ -27,3 +27,39 @@
 |03|Cost|Machine should be built with minimal budget|
 |04|No. Of designs drawn at a time|the one selected design drawn at a time|
 |05|Material to be used|Any light weight material|
+
+## 1.3 Identifying Client's objectives
+
+            Table 3: Objectives identified
+
+|Sl.no|Objectives|
+|-----|----------|
+|01|Should be User friendly|
+|02|Should be Portable|
+|03|Should be light weight|
+
+## 1.4 Identifying Client's Constraints
+
+          Identified Constraints
+
+* Cost of Machine should be within Rs 3000.
+* Machine dimensions should be 1 cubic ft.
+* Machine should be maximum 200 gm.
+* There should be at least 2 color options in Machine.
+* Machine should be ready with in 3 months.
+* Machine should take maximum 2 minutes to complete one design.
+* Machine should design one rangoli at a time.
+
+## Establish Functions.
+
+          Table 5: Identified Functions
+
+|Sl.no|Functions|
+|-----|---------|
+|01|machine will sense the design|
+|02|Machine will check the availability of Rngoli|
+|03|rangoli should be kept in a bottle tightly to ensure safety|
+|04|Machine should alert if rangoli is empty|
+|05|machine should keep the bottle shaking|
+|06|should restart if a line of design is overwritten|
+|07|Alert after completion of design|
