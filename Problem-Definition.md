@@ -38,6 +38,10 @@
 |02|Should be Portable|
 |03|Should be light weight|
 
+## Problem definition version 1.1
+
+> **Design a rangoli bot, which is able to draw Required rangoli,should be light weight and user friendly.**
+
 ## 1.4 Identifying Client's Constraints
 
           Identified Constraints
@@ -49,6 +53,10 @@
 * Machine should be ready with in 3 months.
 * Machine should take maximum 2 minutes to complete one design.
 * Machine should design one rangoli at a time.
+
+## Problem definition version 1.2
+
+> **Design a rangoli bot, which is able to draw Required rangoli,should be light weight and user friendly. Machine must not exceed the budget of Rs3000 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 200gm of rangoli with 2 available color options, and should complete one design in 2 mins.**
 
 ## 1.4 Establish Functions.
 
@@ -63,3 +71,6 @@
 |05|machine should keep the bottle shaking|
 |06|should restart if a line of design is overwritten|
 |07|Alert after completion of design|
+
+## Problem definition version 1.3
+> **Design a rangoli bot, which is able to draw Required rangoli,should be light weight and user friendly. Machine must not exceed the budget of Rs3000 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 200gm of rangoli with 2 available color options, and should complete one design in 2 minutes. Machine should alert the user after completion of design and should not go on already drawn design.**
