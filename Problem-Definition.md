@@ -50,7 +50,7 @@
 * Machine should take maximum 2 minutes to complete one design.
 * Machine should design one rangoli at a time.
 
-## Establish Functions.
+## 1.4 Establish Functions.
 
           Table 5: Identified Functions
 
