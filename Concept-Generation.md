@@ -9,7 +9,7 @@
 ### # 8.Inform when rangoli is completed
 
 ## FUNCTION TREE
-
+![](https://photos.app.goo.gl/YCJrN72QsCGSiEBV8)
 ## MORPHOLOGICAL CHART
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
