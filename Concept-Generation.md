@@ -5,8 +5,8 @@
 ###  4.Indicate on/off
 ###  5.Despance rangoli
 ###  6.Sense the obstacals and indicate it
-### # 7.Put colour
-### # 8.Inform when rangoli is completed
+###  7.Put colour
+###  8.Inform when rangoli is completed
 
 ## FUNCTION TREE
 
